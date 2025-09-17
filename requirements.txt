@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sentence-transformers
+faiss-cpu
+psycopg2-binary
+PyMuPDF # For PDF processing
+pdf2image # Needed if we stick with this for image handling initially
+pytesseract # Needed for OCR if using pdf2image approach
+python-dotenv # For managing environment variables (like DB credentials)
+openai # For OpenAI API integration
+passlib[bcrypt] # For password hashing
+pyjwt # For JWT token handling
+email-validator # For email validation
+python-jose[cryptography] # For JWT token handling (alternative to pyjwt)
+ua-parser # For user agent parsing
+requests # For HTTP requests in test scripts
